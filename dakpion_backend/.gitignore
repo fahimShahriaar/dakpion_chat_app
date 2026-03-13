@@ -1,0 +1,13 @@
+node_modules/
+.env
+.env.local
+.env.production
+coverage/
+dist/
+logs/
+*.log
+.DS_Store
+docker-compose.override.yml
+config/firebase-credentials.json
+uploads/
+tmp/
